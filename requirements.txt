@@ -1,0 +1,21 @@
+# Core Dependencies
+anthropic>=0.40.0
+requests>=2.31.0
+beautifulsoup4>=4.12.0
+python-dotenv>=1.0.0
+pytz>=2024.1
+openpyxl>=3.1.0  # Excel file handling
+
+# Additional utilities
+lxml>=5.0.0  # XML/HTML parsing support for BeautifulSoup
+html5lib>=1.1  # Better HTML parsing
+
+# Microsoft Graph API (for email access)
+azure-identity>=1.15.0  # Azure AD authentication
+msgraph-core>=1.0.0  # Microsoft Graph core library (optional)
+msgraph-sdk>=1.1.0  # Microsoft Graph SDK (optional, alternative approach)
+
+# Testing (optional)
+pytest>=8.0.0
+pytest-cov>=4.1.0
+responses>=0.24.0  # Mock HTTP responses for testing
